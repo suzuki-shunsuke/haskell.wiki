@@ -1,0 +1,1 @@
+* [Stackの使い方](stack)
